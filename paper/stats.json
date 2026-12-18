@@ -1,0 +1,968 @@
+{
+ "counts": {
+  "finished_projects": 4284,
+  "finished_investments": 608,
+  "agencies": 26,
+  "legacy": 686,
+  "cost": 3428,
+  "cost_investments": 557,
+  "schedule": 3575,
+  "schedule_investments": 569,
+  "flag_actual_equals_plan": 1929,
+  "flag_suspected_unit_error": 7,
+  "flag_end_after_last_update": 137,
+  "flag_no_usable_cost": 834,
+  "flag_possible_duplicate": 15,
+  "first_end": "2009-03-15",
+  "last_end": "2026-05-30"
+ },
+ "outcomes": {
+  "cost_overrun_10": 0.051925,
+  "cost_overrun_30": 0.022754,
+  "schedule_slip_10": 0.045874,
+  "schedule_slip_30": 0.01986,
+  "cost_exactly_on_plan": 0.631564,
+  "end_date_exactly_on_plan": 0.835245,
+  "both_exactly_on_plan": 0.55951,
+  "median_cost_overrun_pct": 0.0,
+  "p90": 0.720982,
+  "p95": 10.421564,
+  "total_planned_musd": 47408.05445,
+  "total_actual_musd": 41253.287601,
+  "under_by_10": 0.126896
+ },
+ "agriculture": {
+  "projects": 1041,
+  "share": 0.303676,
+  "exactly_on_plan": 0.893372,
+  "cost_overrun_10": 0.004803,
+  "others_cost_overrun_10": 0.072476,
+  "others_schedule_slip_10": 0.062193,
+  "others_exactly_on_plan": 0.413909
+ },
+ "removed_since_july": {
+  "projects": 60,
+  "canceled": 9
+ },
+ "tests": {
+  "primary": {
+   "label": "Rating at project start vs cost overrun of 10% or more",
+   "projects": 1471,
+   "investments": 303,
+   "agencies": 21,
+   "events": 125,
+   "base_rate": 0.084976,
+   "auc": 0.483715,
+   "auc_ci": [
+    0.4174,
+    0.5535
+   ],
+   "within_agency_auc": 0.547657,
+   "within_agency_auc_ci": [
+    0.4863,
+    0.6141
+   ],
+   "rate_low_risk_4_5": 0.091743,
+   "n_low_risk_4_5": 545,
+   "rate_higher_risk_1_3": 0.080994,
+   "n_higher_risk_1_3": 926,
+   "difference_higher_minus_low": -0.01075,
+   "difference_ci": [
+    -0.0602,
+    0.0342
+   ],
+   "by_rating": [
+    {
+     "rating": 1,
+     "projects": 7,
+     "investments": 6,
+     "events": 0,
+     "rate": 0.0,
+     "ci": null
+    },
+    {
+     "rating": 2,
+     "projects": 28,
+     "investments": 19,
+     "events": 0,
+     "rate": 0.0,
+     "ci": null
+    },
+    {
+     "rating": 3,
+     "projects": 891,
+     "investments": 204,
+     "events": 75,
+     "rate": 0.084175,
+     "ci": [
+      0.0544,
+      0.1155
+     ]
+    },
+    {
+     "rating": 4,
+     "projects": 450,
+     "investments": 110,
+     "events": 46,
+     "rate": 0.102222,
+     "ci": [
+      0.0499,
+      0.1556
+     ]
+    },
+    {
+     "rating": 5,
+     "projects": 95,
+     "investments": 30,
+     "events": 4,
+     "rate": 0.042105,
+     "ci": [
+      0.0,
+      0.1111
+     ]
+    }
+   ]
+  },
+  "schedule_at_start": {
+   "label": "Rating at project start vs finishing 10% or more late",
+   "projects": 1507,
+   "investments": 307,
+   "agencies": 21,
+   "events": 79,
+   "base_rate": 0.052422,
+   "auc": 0.458444,
+   "auc_ci": [
+    0.3754,
+    0.5381
+   ],
+   "within_agency_auc": 0.509437,
+   "within_agency_auc_ci": [
+    0.4347,
+    0.5716
+   ],
+   "rate_low_risk_4_5": 0.057041,
+   "n_low_risk_4_5": 561,
+   "rate_higher_risk_1_3": 0.049683,
+   "n_higher_risk_1_3": 946,
+   "difference_higher_minus_low": -0.007358,
+   "difference_ci": [
+    -0.0414,
+    0.0251
+   ],
+   "by_rating": [
+    {
+     "rating": 1,
+     "projects": 7,
+     "investments": 6,
+     "events": 0,
+     "rate": 0.0,
+     "ci": null
+    },
+    {
+     "rating": 2,
+     "projects": 29,
+     "investments": 19,
+     "events": 1,
+     "rate": 0.034483,
+     "ci": [
+      0.0,
+      0.1111
+     ]
+    },
+    {
+     "rating": 3,
+     "projects": 910,
+     "investments": 206,
+     "events": 46,
+     "rate": 0.050549,
+     "ci": [
+      0.0315,
+      0.0727
+     ]
+    },
+    {
+     "rating": 4,
+     "projects": 463,
+     "investments": 113,
+     "events": 18,
+     "rate": 0.038877,
+     "ci": [
+      0.0204,
+      0.0644
+     ]
+    },
+    {
+     "rating": 5,
+     "projects": 98,
+     "investments": 31,
+     "events": 14,
+     "rate": 0.142857,
+     "ci": [
+      0.0689,
+      0.2209
+     ]
+    }
+   ]
+  },
+  "cost_before_delivery": {
+   "label": "Rating 90 days before delivery vs cost overrun of 10% or more",
+   "projects": 1881,
+   "investments": 398,
+   "agencies": 21,
+   "events": 145,
+   "base_rate": 0.077087,
+   "auc": 0.534562,
+   "auc_ci": [
+    0.457,
+    0.6103
+   ],
+   "within_agency_auc": 0.563533,
+   "within_agency_auc_ci": [
+    0.5076,
+    0.6164
+   ],
+   "rate_low_risk_4_5": 0.06599,
+   "n_low_risk_4_5": 788,
+   "rate_higher_risk_1_3": 0.085087,
+   "n_higher_risk_1_3": 1093,
+   "difference_higher_minus_low": 0.019097,
+   "difference_ci": [
+    -0.0292,
+    0.0641
+   ],
+   "by_rating": [
+    {
+     "rating": 1,
+     "projects": 7,
+     "investments": 5,
+     "events": 0,
+     "rate": 0.0,
+     "ci": null
+    },
+    {
+     "rating": 2,
+     "projects": 33,
+     "investments": 18,
+     "events": 2,
+     "rate": 0.060606,
+     "ci": [
+      0.0,
+      0.1852
+     ]
+    },
+    {
+     "rating": 3,
+     "projects": 1053,
+     "investments": 239,
+     "events": 91,
+     "rate": 0.08642,
+     "ci": [
+      0.0576,
+      0.1171
+     ]
+    },
+    {
+     "rating": 4,
+     "projects": 649,
+     "investments": 203,
+     "events": 46,
+     "rate": 0.070878,
+     "ci": [
+      0.0328,
+      0.1158
+     ]
+    },
+    {
+     "rating": 5,
+     "projects": 139,
+     "investments": 46,
+     "events": 6,
+     "rate": 0.043165,
+     "ci": [
+      0.0098,
+      0.0873
+     ]
+    }
+   ]
+  },
+  "schedule_before_delivery": {
+   "label": "Rating 90 days before delivery vs finishing 10% or more late",
+   "projects": 1953,
+   "investments": 409,
+   "agencies": 21,
+   "events": 107,
+   "base_rate": 0.054788,
+   "auc": 0.490535,
+   "auc_ci": [
+    0.4215,
+    0.5593
+   ],
+   "within_agency_auc": 0.511357,
+   "within_agency_auc_ci": [
+    0.4295,
+    0.5854
+   ],
+   "rate_low_risk_4_5": 0.055355,
+   "n_low_risk_4_5": 831,
+   "rate_higher_risk_1_3": 0.054367,
+   "n_higher_risk_1_3": 1122,
+   "difference_higher_minus_low": -0.000988,
+   "difference_ci": [
+    -0.0273,
+    0.0257
+   ],
+   "by_rating": [
+    {
+     "rating": 1,
+     "projects": 7,
+     "investments": 5,
+     "events": 1,
+     "rate": 0.142857,
+     "ci": [
+      0.0,
+      0.375
+     ]
+    },
+    {
+     "rating": 2,
+     "projects": 34,
+     "investments": 19,
+     "events": 4,
+     "rate": 0.117647,
+     "ci": [
+      0.0256,
+      0.276
+     ]
+    },
+    {
+     "rating": 3,
+     "projects": 1081,
+     "investments": 242,
+     "events": 56,
+     "rate": 0.051804,
+     "ci": [
+      0.0345,
+      0.0717
+     ]
+    },
+    {
+     "rating": 4,
+     "projects": 689,
+     "investments": 213,
+     "events": 31,
+     "rate": 0.044993,
+     "ci": [
+      0.0273,
+      0.0663
+     ]
+    },
+    {
+     "rating": 5,
+     "projects": 142,
+     "investments": 49,
+     "events": 15,
+     "rate": 0.105634,
+     "ci": [
+      0.0454,
+      0.1759
+     ]
+    }
+   ]
+  }
+ },
+ "logit_cost": {
+  "rating_only": {
+   "odds_ratio_low_risk": 1.143434,
+   "ci": [
+    0.632003,
+    2.068729
+   ],
+   "p": 0.657702,
+   "projects": 1469,
+   "converged": true
+  },
+  "with_project_controls": {
+   "odds_ratio_low_risk": 1.137619,
+   "ci": [
+    0.685918,
+    1.88678
+   ],
+   "p": 0.617429,
+   "projects": 1469,
+   "converged": true
+  },
+  "with_controls_and_agency": {
+   "odds_ratio_low_risk": 0.601974,
+   "ci": [
+    0.352976,
+    1.02662
+   ],
+   "p": 0.062391,
+   "projects": 1401,
+   "converged": true
+  }
+ },
+ "logit_schedule": {
+  "rating_only": {
+   "odds_ratio_low_risk": 1.156284,
+   "ci": [
+    0.623173,
+    2.145459
+   ],
+   "p": 0.64521,
+   "projects": 1501,
+   "converged": true
+  },
+  "with_project_controls": {
+   "odds_ratio_low_risk": 1.146591,
+   "ci": [
+    0.570985,
+    2.302461
+   ],
+   "p": 0.700564,
+   "projects": 1501,
+   "converged": true
+  },
+  "with_controls_and_agency": {
+   "odds_ratio_low_risk": 0.703349,
+   "ci": [
+    0.388158,
+    1.274483
+   ],
+   "p": 0.245938,
+   "projects": 1322,
+   "converged": true
+  }
+ },
+ "out_of_sample_cost": {
+  "base_rate_only": {
+   "auc": 0.5,
+   "brier": 0.07841
+  },
+  "size_length_type_agency": {
+   "auc": 0.71184,
+   "brier": 0.075712
+  },
+  "same_plus_rating": {
+   "auc": 0.7224,
+   "brier": 0.075382
+  }
+ },
+ "out_of_sample_schedule": {
+  "base_rate_only": {
+   "auc": 0.5,
+   "brier": 0.049998
+  },
+  "size_length_type_agency": {
+   "auc": 0.790303,
+   "brier": 0.048077
+  },
+  "same_plus_rating": {
+   "auc": 0.787094,
+   "brier": 0.048378
+  }
+ },
+ "sensitivity": {
+  "major_only": {
+   "label": "Major investments only",
+   "projects": 1423,
+   "investments": 272,
+   "agencies": 20,
+   "events": 125,
+   "base_rate": 0.087843,
+   "auc": 0.482293,
+   "auc_ci": [
+    0.4184,
+    0.5553
+   ],
+   "within_agency_auc": 0.546575,
+   "within_agency_auc_ci": [
+    0.4858,
+    0.6128
+   ],
+   "rate_low_risk_4_5": 0.09542,
+   "n_low_risk_4_5": 524,
+   "rate_higher_risk_1_3": 0.083426,
+   "n_higher_risk_1_3": 899,
+   "difference_higher_minus_low": -0.011994,
+   "difference_ci": [
+    -0.0616,
+    0.0376
+   ],
+   "by_rating": [
+    {
+     "rating": 1,
+     "projects": 7,
+     "investments": 6,
+     "events": 0,
+     "rate": 0.0,
+     "ci": null
+    },
+    {
+     "rating": 2,
+     "projects": 25,
+     "investments": 16,
+     "events": 0,
+     "rate": 0.0,
+     "ci": null
+    },
+    {
+     "rating": 3,
+     "projects": 867,
+     "investments": 187,
+     "events": 75,
+     "rate": 0.086505,
+     "ci": [
+      0.0557,
+      0.118
+     ]
+    },
+    {
+     "rating": 4,
+     "projects": 436,
+     "investments": 101,
+     "events": 46,
+     "rate": 0.105505,
+     "ci": [
+      0.0525,
+      0.1587
+     ]
+    },
+    {
+     "rating": 5,
+     "projects": 88,
+     "investments": 26,
+     "events": 4,
+     "rate": 0.045455,
+     "ci": [
+      0.0,
+      0.1196
+     ]
+    }
+   ]
+  },
+  "drop_end_after_update": {
+   "label": "Without records last updated before their finish date",
+   "projects": 1471,
+   "investments": 303,
+   "agencies": 21,
+   "events": 125,
+   "base_rate": 0.084976,
+   "auc": 0.483715,
+   "auc_ci": [
+    0.4174,
+    0.5535
+   ],
+   "within_agency_auc": 0.547657,
+   "within_agency_auc_ci": [
+    0.4863,
+    0.6141
+   ],
+   "rate_low_risk_4_5": 0.091743,
+   "n_low_risk_4_5": 545,
+   "rate_higher_risk_1_3": 0.080994,
+   "n_higher_risk_1_3": 926,
+   "difference_higher_minus_low": -0.01075,
+   "difference_ci": [
+    -0.0602,
+    0.0342
+   ],
+   "by_rating": [
+    {
+     "rating": 1,
+     "projects": 7,
+     "investments": 6,
+     "events": 0,
+     "rate": 0.0,
+     "ci": null
+    },
+    {
+     "rating": 2,
+     "projects": 28,
+     "investments": 19,
+     "events": 0,
+     "rate": 0.0,
+     "ci": null
+    },
+    {
+     "rating": 3,
+     "projects": 891,
+     "investments": 204,
+     "events": 75,
+     "rate": 0.084175,
+     "ci": [
+      0.0544,
+      0.1155
+     ]
+    },
+    {
+     "rating": 4,
+     "projects": 450,
+     "investments": 110,
+     "events": 46,
+     "rate": 0.102222,
+     "ci": [
+      0.0499,
+      0.1556
+     ]
+    },
+    {
+     "rating": 5,
+     "projects": 95,
+     "investments": 30,
+     "events": 4,
+     "rate": 0.042105,
+     "ci": [
+      0.0,
+      0.1111
+     ]
+    }
+   ]
+  },
+  "drop_actual_equals_plan": {
+   "label": "Only projects whose result differs from the plan on file",
+   "projects": 896,
+   "investments": 208,
+   "agencies": 21,
+   "events": 125,
+   "base_rate": 0.139509,
+   "auc": 0.490869,
+   "auc_ci": [
+    0.4311,
+    0.5548
+   ],
+   "within_agency_auc": 0.564643,
+   "within_agency_auc_ci": [
+    0.5014,
+    0.6298
+   ],
+   "rate_low_risk_4_5": 0.147059,
+   "n_low_risk_4_5": 340,
+   "rate_higher_risk_1_3": 0.134892,
+   "n_higher_risk_1_3": 556,
+   "difference_higher_minus_low": -0.012167,
+   "difference_ci": [
+    -0.0738,
+    0.0514
+   ],
+   "by_rating": [
+    {
+     "rating": 1,
+     "projects": 3,
+     "investments": 3,
+     "events": 0,
+     "rate": 0.0,
+     "ci": null
+    },
+    {
+     "rating": 2,
+     "projects": 17,
+     "investments": 14,
+     "events": 0,
+     "rate": 0.0,
+     "ci": null
+    },
+    {
+     "rating": 3,
+     "projects": 536,
+     "investments": 142,
+     "events": 75,
+     "rate": 0.139925,
+     "ci": [
+      0.0942,
+      0.1859
+     ]
+    },
+    {
+     "rating": 4,
+     "projects": 272,
+     "investments": 72,
+     "events": 46,
+     "rate": 0.169118,
+     "ci": [
+      0.0965,
+      0.2261
+     ]
+    },
+    {
+     "rating": 5,
+     "projects": 68,
+     "investments": 24,
+     "events": 4,
+     "rate": 0.058824,
+     "ci": [
+      0.0,
+      0.1489
+     ]
+    }
+   ]
+  },
+  "rating_within_year": {
+   "label": "Rating no more than a year old at project start",
+   "projects": 1204,
+   "investments": 287,
+   "agencies": 21,
+   "events": 119,
+   "base_rate": 0.098837,
+   "auc": 0.505615,
+   "auc_ci": [
+    0.4352,
+    0.5778
+   ],
+   "within_agency_auc": 0.550901,
+   "within_agency_auc_ci": [
+    0.4849,
+    0.6249
+   ],
+   "rate_low_risk_4_5": 0.096386,
+   "n_low_risk_4_5": 498,
+   "rate_higher_risk_1_3": 0.100567,
+   "n_higher_risk_1_3": 706,
+   "difference_higher_minus_low": 0.004181,
+   "difference_ci": [
+    -0.0503,
+    0.0546
+   ],
+   "by_rating": [
+    {
+     "rating": 1,
+     "projects": 7,
+     "investments": 6,
+     "events": 0,
+     "rate": 0.0,
+     "ci": null
+    },
+    {
+     "rating": 2,
+     "projects": 27,
+     "investments": 18,
+     "events": 0,
+     "rate": 0.0,
+     "ci": null
+    },
+    {
+     "rating": 3,
+     "projects": 672,
+     "investments": 191,
+     "events": 71,
+     "rate": 0.105655,
+     "ci": [
+      0.0701,
+      0.1398
+     ]
+    },
+    {
+     "rating": 4,
+     "projects": 417,
+     "investments": 108,
+     "events": 45,
+     "rate": 0.107914,
+     "ci": [
+      0.0518,
+      0.1622
+     ]
+    },
+    {
+     "rating": 5,
+     "projects": 81,
+     "investments": 30,
+     "events": 3,
+     "rate": 0.037037,
+     "ci": [
+      0.0,
+      0.1167
+     ]
+    }
+   ]
+  },
+  "keep_suspected_errors": {
+   "label": "Keeping suspected unit errors and duplicates",
+   "projects": 1476,
+   "investments": 303,
+   "agencies": 21,
+   "events": 126,
+   "base_rate": 0.085366,
+   "auc": 0.485373,
+   "auc_ci": [
+    0.4203,
+    0.5553
+   ],
+   "within_agency_auc": 0.549034,
+   "within_agency_auc_ci": [
+    0.4872,
+    0.6142
+   ],
+   "rate_low_risk_4_5": 0.091408,
+   "n_low_risk_4_5": 547,
+   "rate_higher_risk_1_3": 0.081808,
+   "n_higher_risk_1_3": 929,
+   "difference_higher_minus_low": -0.009599,
+   "difference_ci": [
+    -0.0584,
+    0.0355
+   ],
+   "by_rating": [
+    {
+     "rating": 1,
+     "projects": 7,
+     "investments": 6,
+     "events": 0,
+     "rate": 0.0,
+     "ci": null
+    },
+    {
+     "rating": 2,
+     "projects": 28,
+     "investments": 19,
+     "events": 0,
+     "rate": 0.0,
+     "ci": null
+    },
+    {
+     "rating": 3,
+     "projects": 894,
+     "investments": 204,
+     "events": 76,
+     "rate": 0.085011,
+     "ci": [
+      0.0552,
+      0.1155
+     ]
+    },
+    {
+     "rating": 4,
+     "projects": 452,
+     "investments": 110,
+     "events": 46,
+     "rate": 0.10177,
+     "ci": [
+      0.0497,
+      0.155
+     ]
+    },
+    {
+     "rating": 5,
+     "projects": 95,
+     "investments": 30,
+     "events": 4,
+     "rate": 0.042105,
+     "ci": [
+      0.0,
+      0.1111
+     ]
+    }
+   ]
+  },
+  "without_usda": {
+   "label": "Without Agriculture, the largest contributor",
+   "projects": 1463,
+   "investments": 295,
+   "agencies": 20,
+   "events": 125,
+   "base_rate": 0.085441,
+   "auc": 0.48162,
+   "auc_ci": [
+    0.4168,
+    0.5511
+   ],
+   "within_agency_auc": 0.547657,
+   "within_agency_auc_ci": [
+    0.4845,
+    0.614
+   ],
+   "rate_low_risk_4_5": 0.09311,
+   "n_low_risk_4_5": 537,
+   "rate_higher_risk_1_3": 0.080994,
+   "n_higher_risk_1_3": 926,
+   "difference_higher_minus_low": -0.012116,
+   "difference_ci": [
+    -0.0588,
+    0.0346
+   ],
+   "by_rating": [
+    {
+     "rating": 1,
+     "projects": 7,
+     "investments": 6,
+     "events": 0,
+     "rate": 0.0,
+     "ci": null
+    },
+    {
+     "rating": 2,
+     "projects": 28,
+     "investments": 19,
+     "events": 0,
+     "rate": 0.0,
+     "ci": null
+    },
+    {
+     "rating": 3,
+     "projects": 891,
+     "investments": 204,
+     "events": 75,
+     "rate": 0.084175,
+     "ci": [
+      0.0544,
+      0.1155
+     ]
+    },
+    {
+     "rating": 4,
+     "projects": 444,
+     "investments": 104,
+     "events": 46,
+     "rate": 0.103604,
+     "ci": [
+      0.0519,
+      0.158
+     ]
+    },
+    {
+     "rating": 5,
+     "projects": 93,
+     "investments": 28,
+     "events": 4,
+     "rate": 0.043011,
+     "ci": [
+      0.0,
+      0.1087
+     ]
+    }
+   ]
+  }
+ },
+ "legacy": {
+  "projects": 686,
+  "published_overrun_10": 0.135569,
+  "current_overrun_10_published": 0.051925
+ },
+ "compare_thomas": {
+  "projects": 1454,
+  "low_risk": 0.09311,
+  "other": 0.082879,
+  "published_by_thomas": {
+   "projects": 1450,
+   "low_risk": 0.093,
+   "other": 0.083
+  }
+ },
+ "awards": {
+  "links": 8776,
+  "matched": 7628,
+  "match_rate": 0.869189,
+  "investments": 566,
+  "investments_matched": 518,
+  "finished_projects_with_award": 3310
+ },
+ "ratings": {
+  "rows": 11170,
+  "investments": 1773,
+  "comments_mentioning_rebaseline": 78,
+  "investments_mentioning": 36
+ },
+ "reference_classes": {
+  "cells": 12,
+  "usable": 10
+ }
+}
