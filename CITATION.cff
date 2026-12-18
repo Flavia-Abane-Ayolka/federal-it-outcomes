@@ -10,4 +10,13 @@ authors:
     affiliation: "Independent Researcher, Westbrook, Maine, USA"
 license: CC-BY-4.0
 repository-code: "https://github.com/Flavia-Abane-Ayolka/federal-it-outcomes"
+references:
+  - type: dataset
+    title: "Federal IT Investment Outcomes Archive: Federal IT Dashboard public data, snapshot of 17 December 2026"
+    authors:
+      - family-names: "Ayolka"
+        given-names: "Flavia Abane"
+        orcid: "https://orcid.org/0009-0002-0001-7550"
+    doi: "10.5281/zenodo.25388815"
+    date-released: "2026-12-18"
 keywords: ["federal IT", "IT Dashboard", "reference class forecasting", "cost overrun", "CIO risk rating", "open government data"]

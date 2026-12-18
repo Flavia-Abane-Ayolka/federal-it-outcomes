@@ -45,13 +45,13 @@ New here? Start with [docs/START_HERE.md](docs/START_HERE.md). Before quoting a 
 | `data/processed/qa_report.txt` | Counts and checks at every stage |
 | `code/` | Numbered scripts in run order |
 
-The full raw files are in the separate Archive deposit, because they are too large for GitHub.
+The full raw files are in the separate Archive deposit on Zenodo, because they are too large for GitHub: **Federal IT Investment Outcomes Archive, snapshot of 17 December 2026**, https://doi.org/10.5281/zenodo.25388815
 
 ## Run it
 
 ```
 pip install -r requirements.txt
-# unzip the Archive deposit and copy its contents into data/raw/
+# download the Archive from https://doi.org/10.5281/zenodo.25388815, unzip it, and copy its contents into data/raw/
 python code/04_build_benchmark.py
 python code/05_analyze.py
 python code/09_crosscheck_pages.py
