@@ -1,0 +1,13 @@
+investment_type,size_band,projects,investments,median_planned_cost_musd,share_cost_overrun_10,cost_ci_low,cost_ci_high,share_cost_overrun_30,cost_overrun_p50,cost_overrun_p80,cost_overrun_p90,cost_overrun_p95,schedule_projects,share_schedule_slip_10,schedule_ci_low,schedule_ci_high,schedule_slip_pct_p80,schedule_slip_pct_p90,share_actual_exactly_equals_plan,usable
+Major,under $1M,648,151,0.333,0.071,0.0374,0.1305,0.0401,0.0,0.0,2.5876,21.0482,647,0.0711,0.0463,0.1076,0.0,3.059,0.4691,yes
+Major,$1M to $5M,783,221,2.113,0.0766,0.0518,0.1119,0.0358,0.0,0.0,5.6485,20.2439,782,0.0601,0.041,0.0873,0.0,0.2747,0.4202,yes
+Major,$5M to $20M,515,193,8.8125,0.0835,0.0531,0.1289,0.0291,0.0,0.0,7.2958,19.5981,515,0.0427,0.0262,0.0689,0.0,0.0,0.3728,yes
+Major,$20M and over,300,130,38.7656,0.07,0.0442,0.1092,0.02,0.0,0.0,6.0509,14.8199,303,0.0495,0.0269,0.0895,0.0,0.0,0.3567,yes
+Non-major,under $1M,9,5,0.4,0.0,0.0,0.2991,0.0,0.0,0.0,0.0,0.0,9,0.0,0.0,0.2991,0.0,0.0,0.7778,thin: use the wider class
+Non-major,$1M to $5M,3,2,1.975,0.0,0.0,0.5615,0.0,0.0,0.0,0.0,0.0,4,0.0,0.0,0.4899,2.2262,3.8959,0.6667,thin: use the wider class
+Non-major,$5M to $20M,2,2,11.3105,0.0,0.0,0.6576,0.0,0.0,0.0,0.0,0.0,2,0.0,0.0,0.6576,-11.9165,-7.969,0.0,thin: use the wider class
+Non-major,$20M and over,1,1,58.7922,0.0,0.0,0.7935,0.0,-11.6234,-11.6234,-11.6234,-11.6234,1,0.0,0.0,0.7935,0.0,0.0,0.0,thin: use the wider class
+Standard,under $1M,28,15,0.2829,0.0,0.0,0.1206,0.0,0.0,0.0,0.0,0.0,28,0.2143,0.1021,0.3954,15.8382,38.4194,0.6071,thin: use the wider class
+Standard,$1M to $5M,28,16,1.9645,0.0357,0.0061,0.1836,0.0357,0.0,0.0,0.0,0.0,27,0.3333,0.1864,0.5218,19.7981,51.8421,0.3929,thin: use the wider class
+Standard,$5M to $20M,36,20,7.9884,0.0278,0.0048,0.1445,0.0,0.0,0.0,0.0,5.3046,36,0.0833,0.0287,0.2183,0.0,3.8048,0.4167,yes
+Standard,$20M and over,34,9,54.6595,0.0294,0.0052,0.1492,0.0,-0.3675,0.0,0.0,3.3509,34,0.0882,0.0141,0.3953,0.0,1.25,0.1176,thin: use the wider class

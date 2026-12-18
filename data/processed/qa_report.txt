@@ -1,0 +1,25 @@
+QA report. Written by code/04_build_benchmark.py. It lists the counts and checks at each stage.
+
+Projects feed rows: 5747
+With an actual completion date (finished projects): 4284
+  finished projects by record_style: {'current': 3598, 'legacy (no plan on file)': 686}
+  finished projects by status_as_published: {'Completed': 3598, 'Complete': 686}
+  finished projects by investment_type: {'Major': 3389, 'Standard': 724, 'Non-major': 171}
+  flag_suspected_unit_error: 7
+  flag_end_after_last_update: 137
+  flag_no_usable_cost: 834
+  flag_actual_equals_plan: 1929
+  flag_possible_duplicate: 15
+  in_cost_benchmark: 3428
+  in_schedule_benchmark: 3575
+Cost overrun recomputed vs published (opposite sign), share agreeing within 0.1 point: 1.0 of 3428
+Slip days recomputed vs published, share agreeing within 1 day: 1.0 of 3575
+CIO ratings (one per investment per day): 11170 investments: 1773
+  finished projects with rating_at_start: 1529 | in cost benchmark: 1471
+  finished projects with rating_before_delivery: 2023 | in cost benchmark: 1881
+Rating comments mentioning a rebaseline: 78 across 36 investments
+Contract links (investment x contract): 8776 {'matched on contract and vehicle number': 3973, 'matched on contract number (only one exists)': 3655, 'not found': 1115, 'ambiguous (several awards share this number)': 33}
+  match rate: 0.8692
+  finished projects whose investment has at least one matched award: 3310 of 4284
+Projects in the July 2026 official copy: 5790 | no longer on the Dashboard: 60 {'In Progress': 51, 'Canceled': 9}
+Benchmark rows: 4284 | cost: 3428 | schedule: 3575

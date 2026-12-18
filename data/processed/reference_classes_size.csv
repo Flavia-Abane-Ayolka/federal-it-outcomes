@@ -1,0 +1,5 @@
+size_band,projects,investments,median_planned_cost_musd,share_cost_overrun_10,cost_ci_low,cost_ci_high,share_cost_overrun_30,cost_overrun_p50,cost_overrun_p80,cost_overrun_p90,cost_overrun_p95,schedule_projects,share_schedule_slip_10,schedule_ci_low,schedule_ci_high,schedule_slip_pct_p80,schedule_slip_pct_p90,share_actual_exactly_equals_plan,usable
+under $1M,1201,278,0.3238,0.0391,0.02,0.0752,0.0216,0.0,0.0,0.0,4.2398,1199,0.0484,0.0345,0.0673,0.0,0.0,0.6819,yes
+$1M to $5M,1148,329,2.1,0.0549,0.0376,0.0795,0.0261,0.0,0.0,1.521,12.1748,1147,0.0514,0.0369,0.0713,0.0,0.0,0.5444,yes
+$5M to $20M,694,273,8.7252,0.0663,0.0426,0.1016,0.0231,0.0,0.0,3.3054,15.0086,694,0.036,0.0229,0.0562,0.0,0.0,0.4625,yes
+$20M and over,385,160,38.2741,0.0571,0.0364,0.0886,0.0156,0.0,0.0,3.5545,10.7124,388,0.0464,0.0255,0.0831,0.0,0.0,0.3974,yes

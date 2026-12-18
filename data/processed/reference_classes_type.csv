@@ -1,0 +1,4 @@
+investment_type,projects,investments,median_planned_cost_musd,share_cost_overrun_10,cost_ci_low,cost_ci_high,share_cost_overrun_30,cost_overrun_p50,cost_overrun_p80,cost_overrun_p90,cost_overrun_p95,schedule_projects,share_schedule_slip_10,schedule_ci_low,schedule_ci_high,schedule_slip_pct_p80,schedule_slip_pct_p90,share_actual_exactly_equals_plan,usable
+Major,2714,422,2.171,0.0637,0.0474,0.0852,0.028,0.0,0.0,3.0651,15.5365,2799,0.0486,0.0377,0.0624,0.0,0.0,0.4937,yes
+Non-major,144,35,0.802,0.0,0.0,0.026,0.0,0.0,0.0,0.0,0.0,160,0.0062,0.0011,0.0345,0.0,0.0,0.9236,yes
+Standard,570,100,1.053,0.0088,0.0038,0.0204,0.0035,0.0,0.0,0.0,0.0,616,0.0438,0.0267,0.0712,0.0,0.0,0.7807,yes
