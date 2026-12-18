@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+*.part
+data/raw/feeds/
+data/raw/business_cases/
+data/raw/gsa_github_snapshots/
+release/
