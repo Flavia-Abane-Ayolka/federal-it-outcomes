@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: dataset
+title: "Federal IT Investment Outcomes Benchmark"
+version: "0.1.0"
+authors:
+  - family-names: "Ayolka"
+    given-names: "Flavia Abane"
+    orcid: "https://orcid.org/0009-0002-0001-7550"
+    affiliation: "Independent Researcher, Westbrook, Maine, USA"
+license: CC-BY-4.0
+repository-code: "https://github.com/Flavia-Abane-Ayolka/federal-it-outcomes"
+keywords: ["federal IT", "IT Dashboard", "reference class forecasting", "cost overrun", "CIO risk rating", "open government data"]
