@@ -1,0 +1,18 @@
+Archive check. Written by code/07_package_archive.py.
+
+feed,rows_csv,rows_json
+it_portfolio,6716,6716
+it_portfolio_cost_pools,326834,326834
+it_portfolio_it_towers,327674,327674
+it_portfolio_cost_pools_it_towers,654508,654508
+it_portfolio_funding_sources,313298,313298
+budget_account_summary,6531,6531
+cio_evaluation_history,11359,11359
+contracts_report,27991,27991
+projects,5747,5747
+op_analysis,2228,2228
+performance,5066,5066
+performance_actual,70664,70664
+
+business case pages saved: 804; pages the site would not serve: 0 []
+fingerprint or row-count problems: 0 []
