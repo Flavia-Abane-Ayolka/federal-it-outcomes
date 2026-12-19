@@ -74,9 +74,6 @@ Step 05 can take several minutes. Its random seed is fixed, so the numbers repea
 
 This benchmark adds all investment types, reference-class tables, sensitivity analyses, a second rating date, a test on unseen investments, investment-level contract links, and a fingerprinted archive with two earlier official copies and the business case pages.
 
-## AI assistance
-
-The code, documentation and draft text were produced with Claude (Anthropic) under the author's direction. OpenAI ChatGPT assisted with verification, parser correction and editing. The author is responsible for checking and approving the content before release.
 
 ## Citation
 
