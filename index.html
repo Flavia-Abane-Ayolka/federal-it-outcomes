@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Federal IT Investment Outcomes: Archive and Benchmark</title>
+<meta name="description" content="A preserved snapshot of the Federal IT Dashboard and a benchmark of 4,284 finished federal IT projects: cost and schedule overruns, CIO risk ratings and base rates.">
+<meta name="author" content="Flavia Abane Ayolka">
+<style>
+  :root { --ink:#1d2433; --muted:#5b6475; --line:#e3e6ec; --accent:#1f5fa8; --bg:#fbfbf9; --card:#ffffff; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: Georgia, "Times New Roman", serif; color:var(--ink); background:var(--bg); line-height:1.6; font-size:18px; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+  header { background:#14213d; color:#fff; padding: 56px 0 44px; }
+  header .kicker { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size:13px; letter-spacing:.12em; text-transform:uppercase; color:#b9c7e4; margin:0 0 12px; }
+  header h1 { font-size: 40px; line-height:1.15; margin:0 0 16px; font-weight:normal; }
+  header p.lede { font-size:20px; color:#e7ecf6; margin:0 0 24px; max-width: 680px; }
+  .byline { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size:15px; color:#d7deec; }
+  .byline a { color:#fff; }
+  .buttons { margin-top:24px; display:flex; flex-wrap:wrap; gap:12px; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .btn { display:inline-block; padding:10px 18px; border-radius:6px; text-decoration:none; font-size:15px; font-weight:600; }
+  .btn.primary { background:#fff; color:#14213d; }
+  .btn.ghost { border:1px solid #8ea2cc; color:#fff; }
+  main { padding: 16px 0 48px; }
+  h2 { font-size: 27px; font-weight:normal; margin: 48px 0 12px; padding-bottom:8px; border-bottom:1px solid var(--line); }
+  ol.findings { padding-left: 0; list-style:none; counter-reset:f; }
+  ol.findings li { counter-increment:f; position:relative; padding: 18px 20px 18px 64px; margin: 0 0 14px; background:var(--card); border:1px solid var(--line); border-radius:8px; }
+  ol.findings li::before { content: counter(f); position:absolute; left:20px; top:16px; width:30px; height:30px; border-radius:50%; background:var(--accent); color:#fff; font-family: system-ui, sans-serif; font-size:15px; font-weight:700; display:flex; align-items:center; justify-content:center; }
+  ol.findings strong { display:block; margin-bottom:4px; }
+  figure { margin: 28px 0; background:var(--card); border:1px solid var(--line); border-radius:8px; padding: 16px; }
+  figure img { width:100%; height:auto; display:block; }
+  figcaption { font-size:15px; color:var(--muted); margin-top:10px; font-style:italic; }
+  ol.steps li { margin-bottom:8px; }
+  code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14.5px; background:#eef1f6; padding: 1px 5px; border-radius:4px; }
+  table { width:100%; border-collapse: collapse; font-size:16px; background:var(--card); }
+  th, td { text-align:left; padding: 9px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { font-family: system-ui, sans-serif; font-size:13px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+  .cite { background:var(--card); border-left:4px solid var(--accent); padding: 14px 18px; font-size:16px; }
+  a { color: var(--accent); }
+  footer { border-top:1px solid var(--line); padding: 24px 0 40px; font-family: system-ui, sans-serif; font-size:14px; color:var(--muted); }
+  @media (max-width: 600px) { body{font-size:17px;} header h1{font-size:30px;} ol.findings li{padding-left:56px;} }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="kicker">Open data &middot; Federal IT investment</p>
+    <h1>Federal IT Investment Outcomes: Archive and Benchmark</h1>
+    <p class="lede">A preserved snapshot of the Federal IT Dashboard, and base rates from 4,284 finished federal IT projects: how often projects like this one went over budget or finished late.</p>
+    <div class="byline">Flavia Abane Ayolka, Independent Researcher &middot; <a href="https://orcid.org/0009-0002-0001-7550">ORCID 0009-0002-0001-7550</a></div>
+    <div class="buttons">
+      <a class="btn primary" href="https://doi.org/10.5281/zenodo.25388815">Archive on Zenodo (DOI)</a>
+      <a class="btn ghost" href="https://github.com/Flavia-Abane-Ayolka/federal-it-outcomes">Code and data on GitHub</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2>What it shows</h2>
+  <ol class="findings">
+    <li><strong>Across agencies, start ratings showed little ability to distinguish cost overruns.</strong>Among 1,471 finished projects with usable cost data and an investment rating at the start, 9.2% of those rated low risk (4 or 5) ran 10% or more over budget. For those rated 1 to 3 it was 8.1%. On a scale where 0.50 is a coin flip, the rating scores 0.48 (95% range 0.42 to 0.55).</li>
+    <li><strong>Comparing projects within agencies there may be a weak signal.</strong>The score is 0.55 (0.49 to 0.61). After allowing for agency, size, length and software, low-risk projects had 0.60 times the odds of an overrun (0.35 to 1.03, p = 0.062). Both ranges include "no effect". With the rating taken 90 days before delivery instead, the within-agency score is 0.56 (0.51 to 0.62): an exploratory result using the eventual completion date. On investments the model had not seen, adding the rating to agency, type, size, length and software moved the score only from 0.71 to 0.72.</li>
+    <li><strong>Reported overruns are rare, and that is a warning sign.</strong>Only 5.2% of 3,428 cost-eligible projects report running 10% or more over budget, and 4.6% of 3,575 schedule-eligible projects report finishing 10% or more late. But 56% of cost-eligible records match the planned finish date and cost within the numerical tolerance defined in the codebook.</li>
+    <li><strong>The public record hides part of the story.</strong>Under the official rules, canceled and deferred projects are masked. Plans can be changed, and the feeds do not say when. Between GSA's July 2026 copy and December, 60 projects disappeared from the feed, 9 of them marked Canceled. This archive keeps them.</li>
+    <li><strong>One agency moves the average.</strong>Agriculture supplies 30% of the cost records and reports 89% of them on plan within tolerance. Without it, the over-budget rate is 7.2%.</li>
+  </ol>
+
+  <figure>
+    <img src="paper/figures/fig1_overrun_by_rating.png" alt="Share of projects 10% or more over budget or late, by the risk rating at project start">
+    <figcaption>Figure 1. Share of eligible projects with start ratings (1,471 for cost and 1,507 for schedule) that ended 10% or more over budget (left) or late (right), by the rating in force on the start date. Lines are 95% ranges from resampling investments. Hollow grey points rest on fewer than 25 investments; no range is shown where no project overran.</figcaption>
+  </figure>
+  <figure>
+    <img src="paper/figures/fig2_prediction_strength.png" alt="How well ratings rank projects by outcome, compared with a coin flip">
+    <figcaption>Figure 2. How well ratings rank projects by outcome, for two outcomes and two rating dates.</figcaption>
+  </figure>
+  <figure>
+    <img src="paper/figures/fig3_reference_classes.png" alt="Base rates of overruns and lateness by investment type and planned cost">
+    <figcaption>Figure 3. Base rates by investment type and planned cost. Paired counts give the cost and schedule denominators, respectively. Classes with fewer than 30 projects or 10 investments are left out.</figcaption>
+  </figure>
+
+  <h2>Use a base rate in three steps</h2>
+  <ol class="steps">
+    <li>Open <a href="https://github.com/Flavia-Abane-Ayolka/federal-it-outcomes/blob/main/data/processed/reference_classes_type_size.csv"><code>reference_classes_type_size.csv</code></a>. Find the row for the project's investment type and planned cost.</li>
+    <li>Read <code>share_cost_overrun_10</code>. That is how often similar finished projects reported going 10% or more over budget. <code>cost_overrun_p95</code> is the overrun that 95% stayed at or below.</li>
+    <li>Use these as historical estimates with uncertain bias. Canceled projects are hidden, and plans may have been reset. Compare with the version that leaves out Agriculture.</li>
+  </ol>
+
+  <h2>What is available</h2>
+  <table>
+    <tr><th>Item</th><th>Contents</th></tr>
+    <tr><td><a href="https://doi.org/10.5281/zenodo.25388815">Archive (Zenodo)</a></td><td>All 12 public IT Portfolio feeds in CSV and JSON as of 17 December 2026, 804 business case pages, two earlier official GSA copies, official documentation and USAspending records, each with a logged SHA-256 fingerprint</td></tr>
+    <tr><td><a href="https://github.com/Flavia-Abane-Ayolka/federal-it-outcomes/blob/main/data/processed/projects_benchmark.csv">projects_benchmark.csv</a></td><td>4,284 finished projects (3,428 usable for cost, 3,575 for schedule)</td></tr>
+    <tr><td><a href="https://github.com/Flavia-Abane-Ayolka/federal-it-outcomes/tree/main/data/processed">reference_classes_*.csv</a></td><td>Base rates by type, size and agency</td></tr>
+    <tr><td><a href="https://github.com/Flavia-Abane-Ayolka/federal-it-outcomes/blob/main/data/processed/rating_history.csv">rating_history.csv</a></td><td>11,170 CIO ratings for 1,773 investments</td></tr>
+    <tr><td><a href="https://github.com/Flavia-Abane-Ayolka/federal-it-outcomes/blob/main/data/processed/investment_awards.csv">investment_awards.csv</a></td><td>8,776 contract links, 87% matched to USAspending</td></tr>
+    <tr><td><a href="https://github.com/Flavia-Abane-Ayolka/federal-it-outcomes/tree/main/code">code/</a></td><td>Numbered scripts that rebuild every number from the Archive</td></tr>
+  </table>
+  <p>Before quoting a number, read the <a href="https://github.com/Flavia-Abane-Ayolka/federal-it-outcomes/blob/main/docs/LIMITATIONS.md">limitations</a>. New to the project? Start with <a href="https://github.com/Flavia-Abane-Ayolka/federal-it-outcomes/blob/main/docs/START_HERE.md">Start Here</a>.</p>
+
+  <h2>Earlier work</h2>
+  <p>Percy Thomas (<a href="https://github.com/thom5710/federal-it-risk">federal-it-risk</a>, 16 December 2026) tested the same question on 1,450 completed major projects and reported overruns of 9.3% under low-risk start ratings and 8.3% under other ratings. Using his definitions, this pipeline finds 9.3% and 8.3% on 1,454 projects, an independent replication. This benchmark adds all investment types, reference-class tables, sensitivity analyses, a second rating date, a test on unseen investments, contract links, and the fingerprinted archive.</p>
+
+  <h2>Cite</h2>
+  <p class="cite">Ayolka, F. A. (2026). <em>Federal IT Investment Outcomes Archive: Federal IT Dashboard public data, snapshot of 17 December 2026</em> (Version 2026-12-17) [Dataset]. Zenodo. <a href="https://doi.org/10.5281/zenodo.25388815">https://doi.org/10.5281/zenodo.25388815</a></p>
+</main>
+
+<footer>
+  <div class="wrap">Code: MIT. Compiled data and documents: CC BY 4.0. Source records are works of the US government. This is not an official government product.</div>
+</footer>
+</body>
+</html>
