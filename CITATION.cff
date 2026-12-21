@@ -3,11 +3,21 @@ message: "If you use this work, please cite it as below."
 type: dataset
 title: "Federal IT Investment Outcomes Benchmark"
 version: "0.1.0"
+date-released: "2026-12-21"
 authors:
   - family-names: "Ayolka"
     given-names: "Flavia Abane"
     orcid: "https://orcid.org/0009-0002-0001-7550"
     affiliation: "Independent Researcher, Westbrook, Maine, USA"
+abstract: >-
+  Harmonized project-level benchmark of 4,284 finished federal IT projects from the
+  public feeds of the Federal IT Dashboard, with planned against actual cost and
+  schedule, CIO risk-rating history, links to USAspending contract awards, and
+  reference-class base rates by investment type and planned cost. Across agencies,
+  CIO risk ratings in force at project start showed little ability to distinguish
+  projects that later reported cost overruns of 10% or more (AUC 0.48, 95% range
+  0.42 to 0.55). The raw data are in the companion Archive,
+  https://doi.org/10.5281/zenodo.25388815.
 license: CC-BY-4.0
 repository-code: "https://github.com/Flavia-Abane-Ayolka/federal-it-outcomes"
 references:
