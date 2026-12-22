@@ -87,9 +87,9 @@ Step 05 can take several minutes. Its random seed is fixed, so the numbers repea
 - SHA-256 checks covered 24 feed files, 804 saved business cases and 152 USAspending responses. The 12 CSV and JSON pairs matched in row count.
 
 {EARLY}
-## AI assistance
+## AI use disclosure
 
-The code, documentation and draft text were produced with Claude (Anthropic) under the author's direction. OpenAI ChatGPT assisted with verification, parser correction and editing. The author is responsible for checking and approving the content before release.
+Anthropic's Claude was used to assist with developing and debugging portions of the data-processing and statistical-analysis code and with drafting and editing the documentation. OpenAI's ChatGPT was used to assist with an independent review of the outputs, which identified one parser correction (step 09). All analyses reported here are executed through the reproducible pipeline in `code/`. The author reviewed the code and outputs, verified the reported results against the underlying sources, edited the documentation, and takes full responsibility for the research, analysis, and content.
 
 ## Citation
 
