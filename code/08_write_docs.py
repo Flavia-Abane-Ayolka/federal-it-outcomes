@@ -66,7 +66,7 @@ New here? Start with [docs/START_HERE.md](docs/START_HERE.md). Before quoting a 
 | `data/processed/qa_report.txt` | Counts and checks at every stage |
 | `code/` | Numbered scripts in run order |
 
-The full raw files are in the separate Archive deposit on Zenodo, because they are too large for GitHub: **Federal IT Investment Outcomes Archive, snapshot of 17 December 2026**, https://doi.org/10.5281/zenodo.25388815
+The full raw files are in the separate Archive deposit on Zenodo, because they are too large for GitHub: **Federal IT Investment Outcomes Archive** (data as of 17 December 2026), https://doi.org/10.5281/zenodo.25388815
 
 ## Run it
 
@@ -101,7 +101,9 @@ To cite the findings, cite the preprint:
 
 To cite the data, cite the Benchmark (all versions: https://doi.org/10.5281/zenodo.25491254) and the Archive (https://doi.org/10.5281/zenodo.25388815). Details are in `CITATION.cff`.
 """
-ARCH = f"""# Federal IT Investment Outcomes Archive (snapshot of 17 December 2026)
+ARCH = f"""# Federal IT Investment Outcomes Archive
+
+Data as of 17 December 2026.
 
 {D}Compiled by Flavia Abane Ayolka, Independent Researcher, https://orcid.org/0009-0002-0001-7550.
 
