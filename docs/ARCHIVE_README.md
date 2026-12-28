@@ -1,4 +1,6 @@
-# Federal IT Investment Outcomes Archive (snapshot of 17 December 2026)
+# Federal IT Investment Outcomes Archive
+
+Data as of 17 December 2026.
 
 Compiled by Flavia Abane Ayolka, Independent Researcher, https://orcid.org/0009-0002-0001-7550.
 
