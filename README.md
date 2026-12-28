@@ -4,6 +4,8 @@ Maintainer: Flavia Abane Ayolka, Independent Researcher, Westbrook, Maine, https
 
 **In plain terms.** This project preserves a snapshot of the Federal IT Dashboard. It then turns 4,284 finished projects into base rates: how often projects like this one went over budget or finished late.
 
+**Paper.** The full analysis is in the preprint *Do Federal CIO Risk Ratings Predict IT Project Overruns?* on Preprints.org, https://doi.org/10.20944/preprints202612.2684.v1 (not peer-reviewed).
+
 New here? Start with [docs/START_HERE.md](docs/START_HERE.md). Before quoting a number, read [docs/LIMITATIONS.md](docs/LIMITATIONS.md).
 
 ## What it shows
@@ -80,4 +82,8 @@ Anthropic's Claude was used to assist with developing and debugging portions of 
 
 ## Citation
 
-See `CITATION.cff`.
+To cite the findings, cite the preprint:
+
+> Abane Ayolka, F. (2026). Do Federal CIO Risk Ratings Predict IT Project Overruns? An Archive and Benchmark of the Federal IT Dashboard, 2009–2026. Preprints. https://doi.org/10.20944/preprints202612.2684.v1
+
+To cite the data, cite the Benchmark (all versions: https://doi.org/10.5281/zenodo.25491254) and the Archive (https://doi.org/10.5281/zenodo.25388815). Details are in `CITATION.cff`.
