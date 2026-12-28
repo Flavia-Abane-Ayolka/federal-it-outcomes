@@ -84,6 +84,6 @@ Anthropic's Claude was used to assist with developing and debugging portions of 
 
 To cite the findings, cite the preprint:
 
-> Abane Ayolka, F. (2026). Do Federal CIO Risk Ratings Predict IT Project Overruns? An Archive and Benchmark of the Federal IT Dashboard, 2009–2026. Preprints. https://doi.org/10.20944/preprints202612.2684.v1
+> Ayolka, F. A. (2026). Do Federal CIO Risk Ratings Predict IT Project Overruns? An Archive and Benchmark of the Federal IT Dashboard, 2009–2026. Preprints. https://doi.org/10.20944/preprints202612.2684.v1
 
 To cite the data, cite the Benchmark (all versions: https://doi.org/10.5281/zenodo.25491254) and the Archive (https://doi.org/10.5281/zenodo.25388815). Details are in `CITATION.cff`.

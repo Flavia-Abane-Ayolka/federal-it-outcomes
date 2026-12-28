@@ -32,8 +32,8 @@ references:
   - type: article
     title: "Do Federal CIO Risk Ratings Predict IT Project Overruns? An Archive and Benchmark of the Federal IT Dashboard, 2009–2026"
     authors:
-      - family-names: "Abane Ayolka"
-        given-names: "Flavia"
+      - family-names: "Ayolka"
+        given-names: "Flavia Abane"
         orcid: "https://orcid.org/0009-0002-0001-7550"
     doi: "10.20944/preprints202612.2684.v1"
     journal: "Preprints"
