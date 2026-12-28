@@ -22,7 +22,7 @@ license: CC-BY-4.0
 repository-code: "https://github.com/Flavia-Abane-Ayolka/federal-it-outcomes"
 references:
   - type: dataset
-    title: "Federal IT Investment Outcomes Archive: Federal IT Dashboard public data, snapshot of 17 December 2026"
+    title: "Federal IT Investment Outcomes Archive: Federal IT Dashboard public data"
     authors:
       - family-names: "Ayolka"
         given-names: "Flavia Abane"

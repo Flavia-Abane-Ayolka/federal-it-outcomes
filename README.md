@@ -47,7 +47,7 @@ New here? Start with [docs/START_HERE.md](docs/START_HERE.md). Before quoting a 
 | `data/processed/qa_report.txt` | Counts and checks at every stage |
 | `code/` | Numbered scripts in run order |
 
-The full raw files are in the separate Archive deposit on Zenodo, because they are too large for GitHub: **Federal IT Investment Outcomes Archive, snapshot of 17 December 2026**, https://doi.org/10.5281/zenodo.25388815
+The full raw files are in the separate Archive deposit on Zenodo, because they are too large for GitHub: **Federal IT Investment Outcomes Archive** (data as of 17 December 2026), https://doi.org/10.5281/zenodo.25388815
 
 ## Run it
 
